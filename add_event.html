@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Add New Event – EventEase</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500&display=swap" rel="stylesheet">
+  <style>
+    body {
+      background: #eef2f3;
+      font-family: 'Poppins', sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    .form-box {
+      background: #fff;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+      width: 400px;
+    }
+    h2 {
+      margin-bottom: 20px;
+      color: #333;
+      text-align: center;
+    }
+    input, textarea, button {
+      width: 100%;
+      margin: 10px 0;
+      padding: 12px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 14px;
+    }
+    button {
+      background: #23a6d5;
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    button:hover {
+      background: #1b8cc7;
+    }
+  </style>
+</head>
+<body>
+  <div class="form-box">
+    <h2>Add New Event</h2>
+    <form action="php/add_event.php" method="POST">
+      <input type="text" name="name" placeholder="Event Name" required>
+      <input type="date" name="date" required>
+      <input type="text" name="venue" placeholder="Venue" required>
+      <textarea name="description" placeholder="Description" rows="4" required></textarea>
+
+      <!-- 🆕 Registration Form Link -->
+      <input type="url" name="registration_link" placeholder="Google Form / Registration Link (optional)">
+
+      <!-- 🆕 Image URL instead of file upload -->
+      <input type="url" name="poster_url" placeholder="Paste Event Poster Image URL" required>
+
+      <button type="submit">Add Event</button>
+    </form>
+  </div>
+</body>
+</html>
